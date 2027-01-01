@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Merge PDFs – DocStitch</title>
+    <link rel="icon" href="icons/48.png" />
+    <link rel="stylesheet" href="app.css" />
+    <script src="lib/theme-boot.js"></script>
+    <script src="vendor/pdf-lib.min.js" defer></script>
+    <script src="vendor/fontkit.js" type="module"></script>
+    <script type="module" src="merge.js"></script>
+  </head>
+  <body data-drop="Drop files to add them">
+    <div class="merge">
+      <header>
+        <h1 class="grow">Merge files into one PDF</h1>
+        <input type="text" id="outName" value="merged" aria-label="Name of the merged file" />
+        <span id="theme"></span>
+        <button class="btn" id="toEditor" disabled>Open in editor</button>
+        <button class="btn primary" id="go" disabled>Download merged PDF</button>
+      </header>
+      <div class="col">
+        <section class="panel">
+          <h2>Files</h2>
+          <button class="drop" id="add">Drop files here or click to choose</button>
+          <p class="mute">PDF, Word, PowerPoint, notebooks, text, code and pictures can be mixed.</p>
+          <div id="sources" class="col" style="gap: 8px"></div>
+        </section>
+        <section class="panel">
+          <div class="row">
+            <h2 class="grow">Open in your browser</h2>
+            <button class="btn" id="addAll" hidden>Add all</button>
+          </div>
+          <div id="tabs" class="col" style="gap: 8px"></div>
+        </section>
+      </div>
+      <div class="col">
+        <section class="panel">
+          <div class="row">
+            <h2 class="grow">Order of pages</h2>
+            <button class="btn" id="addSeg" data-icon="plus" disabled>Add a step</button>
+          </div>
+          <p class="mute" id="help">
+            Each step takes pages from one file. Use the same file as often as you like, for example A pages
+            1-3, then B pages 2-5, then A pages 4-6. Drag steps to reorder them.
+          </p>
+          <div id="segs" class="col" style="gap: 8px"></div>
+          <label class="row" id="recipeRow" hidden
+            ><span class="mute">Or type it</span
+            ><input type="text" id="recipe" class="grow" placeholder="A1-3, B2-5, A4-" spellcheck="false"
+          /></label>
+          <div class="err" id="recipeErr" role="alert"></div>
+        </section>
+        <section class="panel" id="previewBox" hidden>
+          <h2>Result: <span id="count"></span></h2>
+          <div class="thumbs" id="thumbs"></div>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>
