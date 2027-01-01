@@ -1,0 +1,9 @@
+pdf.js 4.10.38 (Mozilla), Apache-2.0, see pdfjs/LICENSE
+@cantoo/pdf-lib 2.11.1, MIT, see pdf-lib.LICENSE.md
+fontkit 2.0.4 (Devon Govett), MIT, https://github.com/foliojs/fontkit
+Fonts in ../fonts: licences alongside each font.
+office.js bundles docx-preview 0.4.1 (Apache-2.0), @aiden0z/pptx-renderer 1.4.0 (Apache-2.0), ECharts (Apache-2.0), JSZip (MIT), mtx-decompressor (MPL-2.0, unmodified, source: npmjs.com/package/mtx-decompressor)
+code.js bundles CodeMirror 6 and Lezer (MIT), marked (MIT)
+Apache-2.0 text: pdfjs/LICENSE
+KaTeX (MIT) is bundled in code.js
+harfbuzzjs 1.6.4 (MIT), see harfbuzz/LICENSE
